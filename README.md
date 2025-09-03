@@ -1,11 +1,8 @@
-# rustchain
- This project is a simple implementation of a blockchain, like Bitcoin. The goal is to create an educational project that can show how a blockchain operates at a basic level
-
-It is a personal project under development, it is not a product.
-
 # RustChain
 
-RustChain is a simple, educational blockchain implementation written in Rust. It is inspired by [Bitcoin](https://bitcoin.org) and aims to demonstrate the core concepts of how a blockchain works at a basic level.
+RustChain is a simple, educational blockchain implementation written in Rust. It is based on how [Bitcoin](https://bitcoin.org) works and aims to demonstrate the core concepts of how a blockchain operates at a basic level.
+
+It is a personal educational project under development, it is not a product.
 
 ## Features
 
